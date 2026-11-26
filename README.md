@@ -24,9 +24,7 @@ Experimental step-response and free-oscillation data were used to estimate syste
 
 The identified rotor transfer function was:
 
-\[
-G(s)=\frac{18.23}{0.173s+1}
-\]
+G(s)= 18.23/{0.173s+1}
 
 ### 2. Controller Design
 
